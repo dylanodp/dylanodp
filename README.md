@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="assets/dylan-on-davenport.png" alt="Dylan on Davenport logo: a green street sign reading Dylan on Davenport" width="220">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dylanodp/dylanodp/main/assets/brand-scenes/profile-banner-night.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dylanodp/dylanodp/main/assets/brand-scenes/profile-banner-day.png">
+  <img src="https://raw.githubusercontent.com/dylanodp/dylanodp/main/assets/brand-scenes/profile-banner-day.png" alt="A tree-lined street overlooking the city skyline" width="100%">
+</picture>
 
 <h1 align="center">Hi, I'm Dylan 👋</h1>
 
